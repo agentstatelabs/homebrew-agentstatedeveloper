@@ -3,28 +3,28 @@
 class Asd < Formula
   desc "AgentStateDeveloper — semantic state layer + read API for AI agents on code"
   homepage "https://github.com/agentstatelabs/AgentStateDeveloper"
-  version "1.4.8"
+  version "1.4.9"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.8/asd-v1.4.8-aarch64-apple-darwin.tar.gz"
-      sha256 "07f2b7cfe2ff47e00e2e8df459e19792bdac9f2b22622ff590fb831e8a821044"
+      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.9/asd-v1.4.9-aarch64-apple-darwin.tar.gz"
+      sha256 "379795eef6ffba732ffb774d1e144707a59e11794bfb50ba83eea43b3a3ae200"
     end
     on_intel do
-      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.8/asd-v1.4.8-x86_64-apple-darwin.tar.gz"
-      sha256 "0e56af03145fd181a1ec7e8c46ba89937a76a8397f9d4b256ccbb60e3d73ca37"
+      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.9/asd-v1.4.9-x86_64-apple-darwin.tar.gz"
+      sha256 "94a25d45cc0e81bf77ed8d761b400b922f275948564a7d118afccc9b437ed90f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.8/asd-v1.4.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b88e2883f2d6cc08308deb86f892427e2de70225c73e189788d633d37f6e3083"
+      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.9/asd-v1.4.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "811e7d6ea73b0847150642c1196dd205be1fea1aaae8fb0df7ea04e91bb79d1e"
     end
     on_arm do
-      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.8/asd-v1.4.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5c00561944d4d16735c4287070e6a09e176895ae8f0c0a401e892bd96615986a"
+      url "https://github.com/agentstatelabs/agentstatedeveloper-releases/releases/download/v1.4.9/asd-v1.4.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "46a527c0b6f6be4ff1b8836290ab0ff294b75fc37cd57d1e9eda60f8b6aeec53"
     end
   end
 
